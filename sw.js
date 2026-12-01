@@ -1,6 +1,6 @@
 // ==================== SERVICE WORKER - ASPIRE v2.0 ====================
-const CACHE_NAME = 'aspire-v2.3';
-const TARGET_URL = 'https://script.google.com/macros/s/AKfycbwdXge16iZddc0g0PrJiENxaJRf0e7t7HaVBimJEJlw7aGDxZRyKWnkADLtvG7647aeag/exec';
+const CACHE_NAME = 'aspire-v2.4';
+const TARGET_URL = 'https://script.google.com/macros/s/AKfycbwWxE_OntrmsukmZSXHXKh1vG8dcrZ2hkwmyWBx2wm6dlJf-OZ7sTJF-XwaNzH5zPhcKw/exec';
 const GAS_URL = TARGET_URL;
 
 // 🔥 STATIC ASSETS (HANYA UNTUK HALAMAN REDIRECT) 
